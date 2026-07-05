@@ -1,5 +1,5 @@
+import { NavLinksType } from "@/constants/portfolio";
 import Link from "next/link";
-import { NavLinksType } from "../layout/navbar";
 
 type Props = {
   isOpen: boolean;
