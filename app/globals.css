@@ -24,3 +24,14 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+@layer components {
+  .main-section {
+    position: relative;
+    background: var(--color-background);
+
+    @variant dark {
+      background: var(--color-foreground);
+    }
+  }
+}
